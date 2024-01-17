@@ -43,11 +43,12 @@ schrijf iets over het verschil tussen graph en rest
 [link naar debriefing](https://docs.google.com/document/d/1gAyJ1WkjX1ac88hbYjXLk9EUR27ps-4wKBuPziZVweo/edit?usp=sharing)
 
 # site map
-
+![image](https://github.com/NBadeloe/free-space-erica-van-dooren/assets/48018083/727f468b-9b0e-4181-a8cb-c8b1a160adc7)
 
 Op basis van de briefing en heb ik een site map gemaakt. Hierin heb ik ook per pagina de sections genoteerd. Dit heb ik grotendeels gedaan zodat ik mijn taken per pagina kan indelen op een projectboard.
 
 ## Projectboard
+![image](https://github.com/NBadeloe/free-space-erica-van-dooren/assets/48018083/0666b3ed-ce34-4df7-a57d-42be0f84b95e)
 
 Zoals ik hierboven al aangegeven heb, heb ik de taken op basis van de pagina’s verdeeld. Ook heb ik de dev-lifecycle hier in kunnen verweken door de taken een label te geven. Dit helpt mij voornamelijk omdat ik de taken per dev lifecycle stap kan filteren.
 
