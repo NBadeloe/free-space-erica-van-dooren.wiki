@@ -1,5 +1,4 @@
-# Analyseren
-## Voorbereiding
+# Voorbereiding
 
 Ik ben begonnen met de informatie die ik van de opdrachtgever heb te analyseren. Hierin wist ik al dat ze een bestaande website heeft waar genoeg info op staat. Ik heb alle bestaande info en toekomstige opties opgeschreven en daarvan een samenvatting gemaakt.
 
@@ -29,6 +28,10 @@ Ik heb meer voor mezelf de tech stacks uitgeschreven om een overzicht te maken m
 ## GraphQL vs RestAPI
 schrijf iets over het verschil tussen graph en rest
 
+## Site map
+![image](https://github.com/NBadeloe/free-space-erica-van-dooren/assets/48018083/727f468b-9b0e-4181-a8cb-c8b1a160adc7)
+
+Op basis van de briefing en heb ik een site map gemaakt. Hierin heb ik ook per pagina de sections genoteerd. Dit heb ik grotendeels gedaan zodat ik mijn taken per pagina kan indelen op een projectboard.
 
 # briefing
 
@@ -42,12 +45,12 @@ schrijf iets over het verschil tussen graph en rest
 # debriefing
 [link naar debriefing](https://docs.google.com/document/d/1gAyJ1WkjX1ac88hbYjXLk9EUR27ps-4wKBuPziZVweo/edit?usp=sharing)
 
-# site map
+## Site map
 ![image](https://github.com/NBadeloe/free-space-erica-van-dooren/assets/48018083/727f468b-9b0e-4181-a8cb-c8b1a160adc7)
 
 Op basis van de briefing en heb ik een site map gemaakt. Hierin heb ik ook per pagina de sections genoteerd. Dit heb ik grotendeels gedaan zodat ik mijn taken per pagina kan indelen op een projectboard.
 
-## Projectboard
+# Projectboard
 ![image](https://github.com/NBadeloe/free-space-erica-van-dooren/assets/48018083/0666b3ed-ce34-4df7-a57d-42be0f84b95e)
 
 Zoals ik hierboven al aangegeven heb, heb ik de taken op basis van de pagina’s verdeeld. Ook heb ik de dev-lifecycle hier in kunnen verweken door de taken een label te geven. Dit helpt mij voornamelijk omdat ik de taken per dev lifecycle stap kan filteren.
@@ -57,4 +60,4 @@ Zoals ik hierboven al aangegeven heb, heb ik de taken op basis van de pagina’s
 # Best practices portfolio
 https://www.uxdesigninstitute.com/blog/8-ux-portfolio-best-practices/
 
-# Testen
+
