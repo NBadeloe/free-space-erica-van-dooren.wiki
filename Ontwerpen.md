@@ -29,7 +29,7 @@ Op basis van mijn nieuwe bevindingen heb ik de volgende kleuren gebruikt.
 | #96AB9D      | #BFD9C8        |
 
 
-
+##  Componenten
 
 ## Bronnen
 
