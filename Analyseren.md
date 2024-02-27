@@ -26,7 +26,22 @@ Ik heb meer voor mezelf de tech stacks uitgeschreven om een overzicht te maken m
 
 
 ## GraphQL vs RestAPI
-schrijf iets over het verschil tussen graph en rest
+
+Het belangrijkste verschil tussen REST API's (Representational State Transfer) en GraphQL ligt in de manier waarop ze client-serverinteracties afhandelen en de manier waarop ze gegevens ophalen van een server.
+
+* REST API's:
+
+Met een REST API worden gegevens opgevraagd via verschillende eindpunten (URL's) die corresponderen met specifieke resources of gegevenstypen.
+Elk eindpunt levert een vooraf gedefinieerde set gegevens terug in het formaat dat is gespecificeerd in de request, meestal JSON of XML.
+REST API's hebben vaak verschillende eindpunten voor verschillende soorten acties, zoals GET voor lezen, POST voor maken, PUT voor bijwerken en DELETE voor verwijderen.
+Bij het gebruik van REST API's kan het voorkomen dat clients te veel of te weinig gegevens ontvangen voor hun behoeften, wat bekend staat als overfetching of underfetching.
+* GraphQL:
+
+GraphQL is een querytaal voor API's waarmee clients precies kunnen specificeren welke gegevens ze van de server willen ontvangen.
+In plaats van meerdere eindpunten te gebruiken, heeft GraphQL één enkel eindpunt waarop clients complexe query's kunnen uitvoeren om de gegevens te krijgen die ze nodig hebben.
+Clients definiëren hun gegevensvereisten in de query zelf, waardoor overfetching en underfetching worden geminimaliseerd.
+GraphQL biedt een flexibel en krachtig datamodel waarin clients de structuur van de gegevens kunnen bepalen op basis van hun specifieke behoeften.
+Hoewel GraphQL flexibiliteit biedt voor het ophalen van gegevens, kan het iets complexer zijn om op te zetten en te begrijpen dan traditionele REST API's
 
 ## Site map
 ![image](https://github.com/NBadeloe/free-space-erica-van-dooren/assets/48018083/727f468b-9b0e-4181-a8cb-c8b1a160adc7)
@@ -55,9 +70,5 @@ Op basis van de briefing en heb ik een site map gemaakt. Hierin heb ik ook per p
 
 Zoals ik hierboven al aangegeven heb, heb ik de taken op basis van de pagina’s verdeeld. Ook heb ik de dev-lifecycle hier in kunnen verweken door de taken een label te geven. Dit helpt mij voornamelijk omdat ik de taken per dev lifecycle stap kan filteren.
 [Link naar projectboard](https://github.com/users/NBadeloe/projects/4)
-
-
-# Best practices portfolio
-https://www.uxdesigninstitute.com/blog/8-ux-portfolio-best-practices/
 
 
