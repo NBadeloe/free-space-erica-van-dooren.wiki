@@ -26,6 +26,8 @@ Op basis van mijn nieuwe bevindingen heb ik de volgende kleuren gebruikt.
 
 
 ##  Componenten
+
+
 ## Updates na feedback
 ![image](https://github.com/NBadeloe/free-space-erica-van-dooren/assets/48018083/aaae1273-3717-493f-883f-bef15b97df44)
 
