@@ -33,6 +33,9 @@ Op basis van mijn nieuwe bevindingen heb ik de volgende kleuren gebruikt.
 
 ### kleur
 De opdrachtgever had aangegeven dat zij de zacht zwarte kleur niet echt mooi vindt. Ik heb tijdens ons gesprek aangegeven dat puur zwart op puur wit niet goed leesbaar is voor mensen met astigmatisme. Ook vond ze de kleur groen toch niet passen bij haar webssite, dit heb ik veranderd naar blauw op basis van de feedback.
+
+![Screenshot 2023-11-23 140919](https://github.com/NBadeloe/free-space-erica-van-dooren/assets/48018083/08a6535d-fa6a-4758-a094-60dcf6cedc9f)
+
 ### vormgeving
 Na feedback heb ik de afgeronde card vierkant gemaakt.
 
