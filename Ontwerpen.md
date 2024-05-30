@@ -26,6 +26,7 @@ Op basis van mijn nieuwe bevindingen heb ik de volgende kleuren gebruikt.
 
 
 ##  Componenten
+In SvelteKit kun je componenten maken volgens het principe van atomic design, wat betekent dat je UI-elementen opdeelt in atomen (kleinste eenheden zoals knoppen en invoervelden), moleculen (combinaties van atomen zoals een zoekbalk), organismen (complexere structuren zoals navigatiebalken), templates en pagina's. Door deze componenten te verbinden met data uit DatoCMS via API-integraties, kun je dynamische en herbruikbare elementen creëren. Dit zorgt voor een flexibele werking van de website, omdat je gemakkelijk content kunt beheren en componenten kunt aanpassen of uitbreiden zonder dat dit veel invloed heeft op andere delen van de site. Hierdoor wordt het onderhoud en de schaalbaarheid van de website verbeterd, wat zowel de gebruikerservaring als de ontwikkelervaring ten goede komt.
 
 
 ## Updates na feedback
