@@ -27,8 +27,62 @@ Op basis van mijn nieuwe bevindingen heb ik de volgende kleuren gebruikt.
 
 ##  Componenten
 In SvelteKit kun je componenten maken volgens het principe van atomic design, wat betekent dat je UI-elementen opdeelt in atomen (kleinste eenheden zoals knoppen en invoervelden), moleculen (combinaties van atomen zoals een zoekbalk), organismen (complexere structuren zoals navigatiebalken), templates en pagina's. Door deze componenten te verbinden met data uit DatoCMS via API-integraties, kun je dynamische en herbruikbare elementen creëren. Dit zorgt voor een flexibele werking van de website, omdat je gemakkelijk content kunt beheren en componenten kunt aanpassen of uitbreiden zonder dat dit veel invloed heeft op andere delen van de site. Hierdoor wordt het onderhoud en de schaalbaarheid van de website verbeterd, wat zowel de gebruikerservaring als de ontwikkelervaring ten goede komt.
+### Schetsen
+
+<img src="https://github.com/NBadeloe/free-space-erica-van-dooren/assets/48018083/ae57efc0-6177-4bc0-a90d-17353adc611c" alt="drawing" width="300" height="00"/>
+<img src="https://github.com/NBadeloe/free-space-erica-van-dooren/assets/48018083/5b89f186-410f-4a57-b1b8-3617b2757d81" alt="drawing" width="300" height="00"/>
+<img src="https://github.com/NBadeloe/free-space-erica-van-dooren/assets/48018083/5b6f9f49-7850-4766-a7e2-4a3b44e3f258" alt="drawing" width="300" height="00"/>
 
 
+### Sveltekit
+![image](https://github.com/NBadeloe/free-space-erica-van-dooren/assets/48018083/8c0eaffd-057c-44cf-8acc-c67102a89f88)
+Door de reviewcarrousel op te delen in moleculen en atomen zorg je ervoor dat onderdelen hergebruikt kunnen worden. In mijn geval heb ik de cards los van de cardcarrousel gemaakt, zodat de data die vanuit het CMS wordt geladen, ingeladen kan worden door middel van een `foreach` of, in het geval van SvelteKit, een `each`.
+
+de componenten kan je inladen door de volgende code toe te passen:
+``` <script>
+import Reviews from "../lib/components/reviews/Reviews.svelte";
+</script>
+
+  <Reviews />
+```
+
+In de review.svelte wordt de data ingeladen en in kaartjes gezet door een each loop:
+``` <script>
+  import ReviewCard from "./ReviewCard.svelte";
+  export let data;
+  const reviews = data?.allReviews || [];
+</script>
+
+<section class="review">
+{#each reviews as review }
+   <ReviewCard
+    naam="{review.name}"
+    review="{review.content}"
+    url="{review.afbeelding.url}"
+  />
+{/each}
+ 
+</section>```
+
+in de reviewCards word er rekening gehouden met dynamische content:
+```<script>
+    export let naam
+    export let review
+    export let url
+</script>
+
+<article class="card-img">
+    <img src="{url}" alt="afbeelding van persoon">
+  </article>
+
+  <article class="card-content">
+    <h3>{naam}</h3>
+    <q>
+      {review}
+    </q>
+  </article>
+<style>
+```
 ## Updates na feedback
 ![image](https://github.com/NBadeloe/free-space-erica-van-dooren/assets/48018083/aaae1273-3717-493f-883f-bef15b97df44)
 
