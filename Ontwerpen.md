@@ -29,9 +29,11 @@ Op basis van mijn nieuwe bevindingen heb ik de volgende kleuren gebruikt.
 In SvelteKit kun je componenten maken volgens het principe van atomic design, wat betekent dat je UI-elementen opdeelt in atomen (kleinste eenheden zoals knoppen en invoervelden), moleculen (combinaties van atomen zoals een zoekbalk), organismen (complexere structuren zoals navigatiebalken), templates en pagina's. Door deze componenten te verbinden met data uit DatoCMS via API-integraties, kun je dynamische en herbruikbare elementen creëren. Dit zorgt voor een flexibele werking van de website, omdat je gemakkelijk content kunt beheren en componenten kunt aanpassen of uitbreiden zonder dat dit veel invloed heeft op andere delen van de site. Hierdoor wordt het onderhoud en de schaalbaarheid van de website verbeterd, wat zowel de gebruikerservaring als de ontwikkelervaring ten goede komt.
 ### Schetsen
 
-<img src="https://github.com/NBadeloe/free-space-erica-van-dooren/assets/48018083/ae57efc0-6177-4bc0-a90d-17353adc611c" alt="drawing" width="300" height="00"/>
-<img src="https://github.com/NBadeloe/free-space-erica-van-dooren/assets/48018083/5b89f186-410f-4a57-b1b8-3617b2757d81" alt="drawing" width="300" height="00"/>
-<img src="https://github.com/NBadeloe/free-space-erica-van-dooren/assets/48018083/5b6f9f49-7850-4766-a7e2-4a3b44e3f258" alt="drawing" width="300" height="00"/>
+<img src="https://github.com/NBadeloe/free-space-erica-van-dooren/assets/48018083/ae57efc0-6177-4bc0-a90d-17353adc611c" alt="drawing" width="300" height="400"/>
+
+<img src="https://github.com/NBadeloe/free-space-erica-van-dooren/assets/48018083/5b89f186-410f-4a57-b1b8-3617b2757d81" alt="drawing" width="300" height="400"/>
+
+<img src="https://github.com/NBadeloe/free-space-erica-van-dooren/assets/48018083/5b6f9f49-7850-4766-a7e2-4a3b44e3f258" alt="drawing" width="300" height="400"/>
 
 
 ### Sveltekit
