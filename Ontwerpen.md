@@ -96,6 +96,8 @@ De opdrachtgever had aangegeven dat zij de zacht zwarte kleur niet echt mooi vin
 ### vormgeving
 Na feedback heb ik de afgeronde card vierkant gemaakt.
 
+## itereren
+
 ## Bronnen
 
 [best google fonts](https://kinsta.com/blog/best-google-fonts/)
