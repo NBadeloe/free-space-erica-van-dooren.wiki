@@ -85,6 +85,8 @@ in de reviewCards word er rekening gehouden met dynamische content:
   </article>
 <style>
 ```
+## schetsen
+
 ## Updates na feedback
 ![image](https://github.com/NBadeloe/free-space-erica-van-dooren/assets/48018083/aaae1273-3717-493f-883f-bef15b97df44)
 
