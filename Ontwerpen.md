@@ -1,6 +1,7 @@
 # Ontwerpen
 
 [](https://m3.material.io/foundations/content-design/style-guide/ux-writing-best-practices)
+## schetsen
 ## Font pairing
 
 De opdrachtgever had aangegeven dat zij de combinatie van font pairing en minimalistisch kleurgebruik(in dit geval groen als accent kleur). Daarom wilde ik font pairing toepassen op een manier waar de detail geinspireerd zijn op haar vakgebied. Voor de heading heb ik gekozen voor een font die voornamelijk gebruikt wordt in het schrijven van literaire producten, op basis van mijn bron heb ik gekeken naar de volgend fonts:  
@@ -13,6 +14,7 @@ Tijdens het maken van de blog overview pagina liep ik tegen een knelpunt aan. Er
 
 
 Om wat meer inspiratie te krijgen heb ik op [random a11y](https://randoma11y.com/) keken naar random kleuren die een goed contrast hebben met grijs. Mijn eerste optie was meteen mijn eerste keuze geworden omdat het perfect past bij het oude pallet. 
+
 ![image](https://github.com/NBadeloe/free-space-erica-van-dooren/assets/48018083/8ca59f13-2683-4ede-b596-a2d2dc7944a8)
 
 
@@ -85,10 +87,13 @@ in de reviewCards word er rekening gehouden met dynamische content:
   </article>
 <style>
 ```
-## schetsen
+
 
 ## Updates na feedback
-![image](https://github.com/NBadeloe/free-space-erica-van-dooren/assets/48018083/aaae1273-3717-493f-883f-bef15b97df44)
+<img src="https://github.com/NBadeloe/free-space-erica-van-dooren/assets/48018083/aaae1273-3717-493f-883f-bef15b97df44" alt="drawing" width="300" height="250"/>
+
+
+
 
 ### kleur
 De opdrachtgever had aangegeven dat zij de zacht zwarte kleur niet echt mooi vindt. Ik heb tijdens ons gesprek aangegeven dat puur zwart op puur wit niet goed leesbaar is voor mensen met astigmatisme. Ook vond ze de kleur groen toch niet passen bij haar webssite, dit heb ik veranderd naar blauw op basis van de feedback.
@@ -99,6 +104,18 @@ De opdrachtgever had aangegeven dat zij de zacht zwarte kleur niet echt mooi vin
 Na feedback heb ik de afgeronde card vierkant gemaakt.
 
 ## itereren
+
+Het maken van verschillende iteraties is een goede frontend design principe omdat het zorgt voor voortdurende verbetering en verfijning van het ontwerp. Door iteratief te werken, kunnen ontwerpers en ontwikkelaars regelmatig feedback verzamelen van gebruikers en belanghebbenden, wat helpt bij het identificeren van problemen en het verifiëren van oplossingen. Dit proces bevordert een gebruiksvriendelijke en effectieve interface door stapsgewijs aanpassingen te maken die gebaseerd zijn op concrete data en inzichten. Bovendien maakt iteratief ontwerpen het mogelijk om flexibel te reageren op veranderende vereisten en nieuwe ideeën, wat leidt tot een robuuster en beter afgestemd eindproduct.
+
+[link naar figma](https://www.figma.com/design/dl9EFuXDZu9sTcvFdAIijA/Erica-van-Dooren?node-id=0-1&t=NPoRJo9D49BAYGmS-1)
+
+<img src="https://github.com/NBadeloe/free-space-erica-van-dooren/assets/48018083/d328c501-b5a8-4436-b2a3-850c11db2790" alt="drawing" width="400" height="350"/>
+alle iteraties van de designs
+
+<img src="https://github.com/NBadeloe/free-space-erica-van-dooren/assets/48018083/8f70a196-9dad-4627-962c-faba6f9be626" alt="drawing" width="400" height="200"/>
+iteraties van de homepage.
+
+
 
 ## Bronnen
 
