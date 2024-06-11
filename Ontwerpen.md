@@ -109,11 +109,14 @@ Het maken van verschillende iteraties is een goede frontend design principe omda
 
 [link naar figma](https://www.figma.com/design/dl9EFuXDZu9sTcvFdAIijA/Erica-van-Dooren?node-id=0-1&t=NPoRJo9D49BAYGmS-1)
 
-<img src="https://github.com/NBadeloe/free-space-erica-van-dooren/assets/48018083/d328c501-b5a8-4436-b2a3-850c11db2790" alt="drawing" width="400" height="350"/>
-alle iteraties van de designs
+<img src="https://github.com/NBadeloe/free-space-erica-van-dooren/assets/48018083/d328c501-b5a8-4436-b2a3-850c11db2790" alt="drawing" width="600" height="350"/>
+
+iteraties van de homepage.alle iteraties van de designs
+
 
 <img src="https://github.com/NBadeloe/free-space-erica-van-dooren/assets/48018083/8f70a196-9dad-4627-962c-faba6f9be626" alt="drawing" width="400" height="200"/>
-iteraties van de homepage.
+
+alle iteraties van de designs
 
 
 
