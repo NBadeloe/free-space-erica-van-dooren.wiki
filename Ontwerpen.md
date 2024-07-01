@@ -1,5 +1,3 @@
-# Ontwerpen
-
 [](https://m3.material.io/foundations/content-design/style-guide/ux-writing-best-practices)
 
 ## Font pairing
