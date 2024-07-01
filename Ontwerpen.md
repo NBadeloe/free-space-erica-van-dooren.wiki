@@ -1,7 +1,7 @@
 # Ontwerpen
 
 [](https://m3.material.io/foundations/content-design/style-guide/ux-writing-best-practices)
-## schetsen
+
 ## Font pairing
 
 De opdrachtgever had aangegeven dat zij de combinatie van font pairing en minimalistisch kleurgebruik(in dit geval groen als accent kleur). Daarom wilde ik font pairing toepassen op een manier waar de detail geinspireerd zijn op haar vakgebied. Voor de heading heb ik gekozen voor een font die voornamelijk gebruikt wordt in het schrijven van literaire producten, op basis van mijn bron heb ik gekeken naar de volgend fonts:  
